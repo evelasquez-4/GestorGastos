@@ -1,0 +1,3 @@
+# Incremento 2 — v0.3.0
+CRUD de movimientos y catálogos mediante Application, candidato separado, validación y persistencia antes de emitir eventos. Referencias archivadas originales permitidas al editar; nuevas no. Nombres predefinidos protegidos; categorías de tipo inmutable. Confirmación de eliminación y advertencias de fecha futura/saldo negativo. Datos demo aislados.
+Pruebas Node: 41/41. Navegador bloqueado, npm EAI_AGAIN. No se completan INC1-001/002/003/004/005/009/011 integralmente. Se conserva configuración provisional y siete esquemas. Decisiones de implementación: confirmaciones nativas, tarjetas en ambas resoluciones y selector de iconos provisional. Contraste documental parcial. Revisión humana y evidencias Git pendientes.

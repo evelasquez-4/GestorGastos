@@ -1,0 +1,591 @@
+
+> gge@0.8.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: centavos exactos
+ok 1 - centavos exactos
+  ---
+  duration_ms: 1.313283
+  type: 'test'
+  ...
+# Subtest: límites
+ok 2 - límites
+  ---
+  duration_ms: 0.423761
+  type: 'test'
+  ...
+# Subtest: Bolivia cambio de día
+ok 3 - Bolivia cambio de día
+  ---
+  duration_ms: 18.249236
+  type: 'test'
+  ...
+# Subtest: fecha válida
+ok 4 - fecha válida
+  ---
+  duration_ms: 0.479803
+  type: 'test'
+  ...
+# Subtest: saldo efectivo y proyectado
+ok 5 - saldo efectivo y proyectado
+  ---
+  duration_ms: 0.25548
+  type: 'test'
+  ...
+# Subtest: catálogos
+ok 6 - catálogos
+  ---
+  duration_ms: 0.33665
+  type: 'test'
+  ...
+# Subtest: persistencia y revisión
+ok 7 - persistencia y revisión
+  ---
+  duration_ms: 0.879318
+  type: 'test'
+  ...
+# Subtest: error de escritura
+ok 8 - error de escritura
+  ---
+  duration_ms: 0.522146
+  type: 'test'
+  ...
+# Subtest: transaction válido
+ok 9 - transaction válido
+  ---
+  duration_ms: 2.191749
+  type: 'test'
+  ...
+# Subtest: transaction campo desconocido
+ok 10 - transaction campo desconocido
+  ---
+  duration_ms: 0.218535
+  type: 'test'
+  ...
+# Subtest: category válido
+ok 11 - category válido
+  ---
+  duration_ms: 0.178425
+  type: 'test'
+  ...
+# Subtest: category campo desconocido
+ok 12 - category campo desconocido
+  ---
+  duration_ms: 0.072097
+  type: 'test'
+  ...
+# Subtest: payment-method válido
+ok 13 - payment-method válido
+  ---
+  duration_ms: 0.113939
+  type: 'test'
+  ...
+# Subtest: payment-method campo desconocido
+ok 14 - payment-method campo desconocido
+  ---
+  duration_ms: 0.07404
+  type: 'test'
+  ...
+# Subtest: settings válido
+ok 15 - settings válido
+  ---
+  duration_ms: 0.062443
+  type: 'test'
+  ...
+# Subtest: settings campo desconocido
+ok 16 - settings campo desconocido
+  ---
+  duration_ms: 0.05378
+  type: 'test'
+  ...
+# Subtest: data-context válido
+ok 17 - data-context válido
+  ---
+  duration_ms: 0.910193
+  type: 'test'
+  ...
+# Subtest: data-context campo desconocido
+ok 18 - data-context campo desconocido
+  ---
+  duration_ms: 0.542056
+  type: 'test'
+  ...
+# Subtest: backup-full válido
+ok 19 - backup-full válido
+  ---
+  duration_ms: 0.652981
+  type: 'test'
+  ...
+# Subtest: backup-full campo desconocido
+ok 20 - backup-full campo desconocido
+  ---
+  duration_ms: 0.105968
+  type: 'test'
+  ...
+# Subtest: backup-partial válido
+ok 21 - backup-partial válido
+  ---
+  duration_ms: 1.430747
+  type: 'test'
+  ...
+# Subtest: backup-partial campo desconocido
+ok 22 - backup-partial campo desconocido
+  ---
+  duration_ms: 0.068983
+  type: 'test'
+  ...
+# Subtest: demo 30, 8 ingresos, 22 gastos, tres meses
+ok 23 - demo 30, 8 ingresos, 22 gastos, tres meses
+  ---
+  duration_ms: 1.576354
+  type: 'test'
+  ...
+# Subtest: referencia incompatible
+ok 24 - referencia incompatible
+  ---
+  duration_ms: 1.019226
+  type: 'test'
+  ...
+# Subtest: nombre protegido
+ok 25 - nombre protegido
+  ---
+  duration_ms: 0.676526
+  type: 'test'
+  ...
+# Subtest: ID duplicado
+ok 26 - ID duplicado
+  ---
+  duration_ms: 1.067938
+  type: 'test'
+  ...
+# Subtest: categoría inválida
+ok 27 - categoría inválida
+  ---
+  duration_ms: 0.098847
+  type: 'test'
+  ...
+# Subtest: eventos y copia defensiva
+ok 28 - eventos y copia defensiva
+  ---
+  duration_ms: 0.906849
+  type: 'test'
+  ...
+# Subtest: rutas
+ok 29 - rutas
+  ---
+  duration_ms: 0.152396
+  type: 'test'
+  ...
+# Subtest: estado corrupto no sobrescrito
+ok 30 - estado corrupto no sobrescrito
+  ---
+  duration_ms: 0.32312
+  type: 'test'
+  ...
+# Subtest: respaldo parcial no admite preferencias
+ok 31 - respaldo parcial no admite preferencias
+  ---
+  duration_ms: 0.098807
+  type: 'test'
+  ...
+# Subtest: full backup accepted
+ok 32 - full backup accepted
+  ---
+  duration_ms: 3.085107
+  type: 'test'
+  ...
+# Subtest: partial accepted
+ok 33 - partial accepted
+  ---
+  duration_ms: 0.273928
+  type: 'test'
+  ...
+# Subtest: cross context rejected
+ok 34 - cross context rejected
+  ---
+  duration_ms: 0.588245
+  type: 'test'
+  ...
+# Subtest: invalid version rejected
+ok 35 - invalid version rejected
+  ---
+  duration_ms: 0.269852
+  type: 'test'
+  ...
+# Subtest: identical merge skipped
+ok 36 - identical merge skipped
+  ---
+  duration_ms: 7.455155
+  type: 'test'
+  ...
+# Subtest: explicit conflict resolution
+ok 37 - explicit conflict resolution
+  ---
+  duration_ms: 1.339121
+  type: 'test'
+  ...
+# Subtest: protected name rejected
+ok 38 - protected name rejected
+  ---
+  duration_ms: 0.667222
+  type: 'test'
+  ...
+# Subtest: duplicate IDs rejected
+ok 39 - duplicate IDs rejected
+  ---
+  duration_ms: 0.480845
+  type: 'test'
+  ...
+# Subtest: merge keeps local settings
+ok 40 - merge keeps local settings
+  ---
+  duration_ms: 1.074828
+  type: 'test'
+  ...
+# Subtest: settings and reset preserve unrelated keys
+ok 41 - settings and reset preserve unrelated keys
+  ---
+  duration_ms: 17.284486
+  type: 'test'
+  ...
+# Subtest: failed settings write preserves store and storage
+ok 42 - failed settings write preserves store and storage
+  ---
+  duration_ms: 7.033599
+  type: 'test'
+  ...
+# Subtest: failed reset restores demo and preserves real state
+ok 43 - failed reset restores demo and preserves real state
+  ---
+  duration_ms: 6.190045
+  type: 'test'
+  ...
+# Subtest: failed import commit preserves store
+ok 44 - failed import commit preserves store
+  ---
+  duration_ms: 5.603903
+  type: 'test'
+  ...
+# Subtest: unresolved merge is not valid
+ok 45 - unresolved merge is not valid
+  ---
+  duration_ms: 0.572642
+  type: 'test'
+  ...
+# Subtest: resolved merge is valid
+ok 46 - resolved merge is valid
+  ---
+  duration_ms: 0.947279
+  type: 'test'
+  ...
+# Subtest: double reset failure blocks further writes
+ok 47 - double reset failure blocks further writes
+  ---
+  duration_ms: 5.925731
+  type: 'test'
+  ...
+# Subtest: translation preserves unknown strings
+ok 48 - translation preserves unknown strings
+  ---
+  duration_ms: 0.593993
+  type: 'test'
+  ...
+# Subtest: all twelve routes resolve
+ok 49 - all twelve routes resolve
+  ---
+  duration_ms: 0.380195
+  type: 'test'
+  ...
+# Subtest: mobile controls and skip link exist in markup
+ok 50 - mobile controls and skip link exist in markup
+  ---
+  duration_ms: 0.485742
+  type: 'test'
+  ...
+# Subtest: crear editar eliminar ingreso
+ok 51 - crear editar eliminar ingreso
+  ---
+  duration_ms: 28.80393
+  type: 'test'
+  ...
+# Subtest: gasto negativo requiere confirmación
+ok 52 - gasto negativo requiere confirmación
+  ---
+  duration_ms: 2.771321
+  type: 'test'
+  ...
+# Subtest: futuro excluido
+ok 53 - futuro excluido
+  ---
+  duration_ms: 2.706554
+  type: 'test'
+  ...
+# Subtest: aperturas múltiples
+ok 54 - aperturas múltiples
+  ---
+  duration_ms: 3.787001
+  type: 'test'
+  ...
+# Subtest: rechazar campos inválidos
+ok 55 - rechazar campos inválidos
+  ---
+  duration_ms: 2.635088
+  type: 'test'
+  ...
+# Subtest: categoría personalizada CRUD y duplicado
+ok 56 - categoría personalizada CRUD y duplicado
+  ---
+  duration_ms: 6.17444
+  type: 'test'
+  ...
+# Subtest: referencia archivada histórica y protección
+ok 57 - referencia archivada histórica y protección
+  ---
+  duration_ms: 4.423187
+  type: 'test'
+  ...
+# Subtest: método personalizado y archivo histórico
+ok 58 - método personalizado y archivo histórico
+  ---
+  duration_ms: 6.145248
+  type: 'test'
+  ...
+# Subtest: demo aislada
+ok 59 - demo aislada
+  ---
+  duration_ms: 10.849071
+  type: 'test'
+  ...
+# Subtest: conflicto no publica evento
+ok 60 - conflicto no publica evento
+  ---
+  duration_ms: 2.246851
+  type: 'test'
+  ...
+# Subtest: día
+ok 61 - día
+  ---
+  duration_ms: 1.568322
+  type: 'test'
+  ...
+# Subtest: semana lunes a domingo cruzando año
+ok 62 - semana lunes a domingo cruzando año
+  ---
+  duration_ms: 0.14127
+  type: 'test'
+  ...
+# Subtest: mes bisiesto
+ok 63 - mes bisiesto
+  ---
+  duration_ms: 0.149442
+  type: 'test'
+  ...
+# Subtest: año
+ok 64 - año
+  ---
+  duration_ms: 0.109953
+  type: 'test'
+  ...
+# Subtest: personalizado inclusivo
+ok 65 - personalizado inclusivo
+  ---
+  duration_ms: 0.133018
+  type: 'test'
+  ...
+# Subtest: rango inválido
+ok 66 - rango inválido
+  ---
+  duration_ms: 0.26228
+  type: 'test'
+  ...
+# Subtest: saldos separados
+ok 67 - saldos separados
+  ---
+  duration_ms: 7.253245
+  type: 'test'
+  ...
+# Subtest: proyección anterior rechazada
+ok 68 - proyección anterior rechazada
+  ---
+  duration_ms: 0.270622
+  type: 'test'
+  ...
+# Subtest: proyección inclusiva y reclasificación
+ok 69 - proyección inclusiva y reclasificación
+  ---
+  duration_ms: 0.364252
+  type: 'test'
+  ...
+# Subtest: búsqueda observaciones
+ok 70 - búsqueda observaciones
+  ---
+  duration_ms: 0.467946
+  type: 'test'
+  ...
+# Subtest: filtros combinados inclusivos
+ok 71 - filtros combinados inclusivos
+  ---
+  duration_ms: 0.398332
+  type: 'test'
+  ...
+# Subtest: orden importe ascendente
+ok 72 - orden importe ascendente
+  ---
+  duration_ms: 0.142011
+  type: 'test'
+  ...
+# Subtest: orden fecha descendente sin mutar
+ok 73 - orden fecha descendente sin mutar
+  ---
+  duration_ms: 0.256942
+  type: 'test'
+  ...
+# Subtest: rango monetario inválido
+ok 74 - rango monetario inválido
+  ---
+  duration_ms: 0.213828
+  type: 'test'
+  ...
+# Subtest: cero como límite
+ok 75 - cero como límite
+  ---
+  duration_ms: 0.084736
+  type: 'test'
+  ...
+# Subtest: sin resultados
+ok 76 - sin resultados
+  ---
+  duration_ms: 0.120309
+  type: 'test'
+  ...
+# Subtest: estado vacío
+ok 77 - estado vacío
+  ---
+  duration_ms: 0.164565
+  type: 'test'
+  ...
+# Subtest: estadísticas excluyen futuros y anteriores
+ok 78 - estadísticas excluyen futuros y anteriores
+  ---
+  duration_ms: 4.214958
+  type: 'test'
+  ...
+# Subtest: saldo anterior y evolución
+ok 79 - saldo anterior y evolución
+  ---
+  duration_ms: 0.241048
+  type: 'test'
+  ...
+# Subtest: porcentaje
+ok 80 - porcentaje
+  ---
+  duration_ms: 0.260537
+  type: 'test'
+  ...
+# Subtest: vacío
+ok 81 - vacío
+  ---
+  duration_ms: 0.816965
+  type: 'test'
+  ...
+# Subtest: no mutación
+ok 82 - no mutación
+  ---
+  duration_ms: 0.259706
+  type: 'test'
+  ...
+# Subtest: JSON completo válido
+ok 83 - JSON completo válido
+  ---
+  duration_ms: 2.91232
+  type: 'test'
+  ...
+# Subtest: JSON parcial válido y referencias
+ok 84 - JSON parcial válido y referencias
+  ---
+  duration_ms: 0.429518
+  type: 'test'
+  ...
+# Subtest: parcial vacío
+ok 85 - parcial vacío
+  ---
+  duration_ms: 0.207409
+  type: 'test'
+  ...
+# Subtest: CSV neutraliza fórmulas
+ok 86 - CSV neutraliza fórmulas
+  ---
+  duration_ms: 0.508285
+  type: 'test'
+  ...
+# Subtest: CSV escapa comillas
+ok 87 - CSV escapa comillas
+  ---
+  duration_ms: 1.256489
+  type: 'test'
+  ...
+# Subtest: CSV BOM y demo
+ok 88 - CSV BOM y demo
+  ---
+  duration_ms: 0.398532
+  type: 'test'
+  ...
+# Subtest: totales efectivos y futuros
+ok 89 - totales efectivos y futuros
+  ---
+  duration_ms: 0.317672
+  type: 'test'
+  ...
+# Subtest: CSV accepts localized headings without changing stored data
+ok 90 - CSV accepts localized headings without changing stored data
+  ---
+  duration_ms: 0.145737
+  type: 'test'
+  ...
+# PDF pages: 6
+# Subtest: stale candidate cannot overwrite newer revision
+ok 91 - stale candidate cannot overwrite newer revision
+  ---
+  duration_ms: 3.506855
+  type: 'test'
+  ...
+# Subtest: stale demo activation blocked
+ok 92 - stale demo activation blocked
+  ---
+  duration_ms: 0.278654
+  type: 'test'
+  ...
+# Subtest: local Chart UMD loads
+ok 93 - local Chart UMD loads
+  ---
+  duration_ms: 11.511047
+  type: 'test'
+  ...
+# Subtest: quick registration does not change route
+ok 94 - quick registration does not change route
+  ---
+  duration_ms: 0.240598
+  type: 'test'
+  ...
+# Subtest: local PDF libraries generate multipage PDF
+ok 95 - local PDF libraries generate multipage PDF
+  ---
+  duration_ms: 96.368206
+  type: 'test'
+  ...
+# Subtest: CRUD no longer uses native confirm
+ok 96 - CRUD no longer uses native confirm
+  ---
+  duration_ms: 0.251404
+  type: 'test'
+  ...
+1..96
+# tests 96
+# suites 0
+# pass 96
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 396.063274

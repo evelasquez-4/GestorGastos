@@ -1,0 +1,2 @@
+# INC-004
+Implementación parcial RF032–039, RF073–078, RF099. Cálculos, tablas y exportación CSV/JSON probados en Node. Adaptadores Chart.js y jsPDF/AutoTable preparados pero no ejecutados ni distribuidos por falta de dependencias. Alternativa temporal: barras y reporte de impresión. Agrupación comparativa diaria; saldo anterior explícito. No se modifica ningún esquema. No se certifica conformidad integral de líneas base. Fase 5 abierta.
