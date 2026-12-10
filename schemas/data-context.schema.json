@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gge.invalid/schema/data-context.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "context": {
+      "enum": [
+        "real",
+        "demo"
+      ]
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "transactions": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "https://gge.invalid/schema/transaction.schema.json"
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 13,
+      "items": {
+        "$ref": "https://gge.invalid/schema/category.schema.json"
+      }
+    },
+    "paymentMethods": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "$ref": "https://gge.invalid/schema/payment-method.schema.json"
+      }
+    },
+    "settings": {
+      "$ref": "https://gge.invalid/schema/settings.schema.json"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "context",
+    "revision",
+    "updatedAt",
+    "transactions",
+    "categories",
+    "paymentMethods",
+    "settings"
+  ]
+}

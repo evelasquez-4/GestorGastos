@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gge.invalid/schema/transaction.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-4[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+    },
+    "type": {
+      "enum": [
+        "income",
+        "expense"
+      ]
+    },
+    "concept": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "pattern": "\\S"
+    },
+    "amountCents": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 99999999
+    },
+    "categoryId": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-4[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+        },
+        {
+          "type": "string",
+          "pattern": "^CAT-(G0[1-8]|I0[1-5])$"
+        }
+      ]
+    },
+    "paymentMethodId": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-4[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+        },
+        {
+          "type": "string",
+          "pattern": "^MP-00[1-6]$"
+        }
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "isOpening": {
+      "type": "boolean"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "concept",
+    "amountCents",
+    "categoryId",
+    "paymentMethodId",
+    "date",
+    "isOpening",
+    "createdAt",
+    "updatedAt"
+  ],
+  "if": {
+    "properties": {
+      "type": {
+        "const": "expense"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "isOpening": {
+        "const": false
+      }
+    }
+  }
+}

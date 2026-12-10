@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gge.invalid/schema/settings.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "language": {
+      "enum": [
+        "es",
+        "en"
+      ]
+    },
+    "theme": {
+      "enum": [
+        "light",
+        "dark"
+      ]
+    }
+  },
+  "required": [
+    "language",
+    "theme"
+  ]
+}

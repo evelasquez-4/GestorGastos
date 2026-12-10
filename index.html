@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GGE — Tus finanzas bajo control</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <header>
+      <strong><span class="brand-icon" aria-hidden="true"></span> GGE</strong
+      ><span id="slogan">Tus finanzas bajo control</span>
+    </header>
+    <div id="demo" hidden>Modo demostración · Datos ficticios</div>
+    <nav id="nav" aria-label="Navegación principal"></nav>
+    <nav id="mobile-nav" aria-label="Navegación móvil">
+      <a href="#/dashboard">Inicio</a><a href="#/history">Historial</a
+      ><button id="quick" type="button">Registrar</button
+      ><a href="#/statistics">Estadísticas</a
+      ><button
+        id="more"
+        type="button"
+        aria-controls="nav"
+        aria-expanded="false"
+      >
+        Más
+      </button>
+    </nav>
+    <main id="main" tabindex="-1"><p>Cargando…</p></main>
+    <p id="status" role="status" aria-live="polite"></p>
+    <script src="vendor/chart.umd.js"></script>
+    <script src="vendor/jspdf.umd.min.js"></script>
+    <script src="vendor/jspdf.plugin.autotable.min.js"></script>
+    <script type="module" src="js/core/app.js"></script>
+  </body>
+</html>

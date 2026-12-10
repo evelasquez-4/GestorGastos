@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gge.invalid/schema/backup-partial.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "GGE_BACKUP"
+    },
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "scope": {
+      "const": "partial"
+    },
+    "sourceContext": {
+      "enum": [
+        "real",
+        "demo"
+      ]
+    },
+    "exportedAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "currency": {
+      "const": "BOB"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "transactions": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "https://gge.invalid/schema/transaction.schema.json"
+          }
+        },
+        "categories": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "https://gge.invalid/schema/category.schema.json"
+          }
+        },
+        "paymentMethods": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "https://gge.invalid/schema/payment-method.schema.json"
+          }
+        }
+      },
+      "required": [
+        "transactions",
+        "categories",
+        "paymentMethods"
+      ]
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "scope",
+    "sourceContext",
+    "exportedAt",
+    "currency",
+    "data"
+  ]
+}

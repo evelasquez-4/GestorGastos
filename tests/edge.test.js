@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { balance, cents, validDate } from '../js/domain/finance.js';
+import { period, filterRows } from '../js/domain/overview.js';
+import { normalize, integrity, validator } from '../js/domain/validation.js';
+import { initial } from '../js/domain/catalogs.js';
+import { inspectBackup } from '../js/domain/imports.js';
+test('unsafe financial sum rejected', () => assert.throws(() => balance([{date:'2026-01-01',type:'income',amountCents:Number.MAX_SAFE_INTEGER},{date:'2026-01-01',type:'income',amountCents:1}], '2026-01-01')));
+test('decimal and calendar edges', () => {assert.equal(cents(' 1,2 '),120);assert.equal(validDate('2025-02-29'),false);assert.equal(validDate('2024-02-29'),true);});
+test('invalid period and filter dates rejected', () => {assert.throws(()=>period('invalid','2026-01-01'));assert.throws(()=>period('day','bad'));assert.throws(()=>filterRows([],{start:'bad'}));});
+test('normalized duplicate catalog rejected', () => {const s=initial();s.categories.push({...s.categories[0],id:'different',name:'  '+s.categories[0].name.toUpperCase()+'  '});assert.equal(integrity(s),false);assert.equal(normalize(' A  B '),'a b');});
+test('unknown schema reference rejected',()=>{const v=validator([{$id:'https://gge.invalid/schema/test.schema.json',$ref:'missing'}]);assert.throws(()=>v('test',{}));});
+test('invalid backup input rejected',()=>{for(const raw of [null,'{','{}'])assert.throws(()=>inspectBackup(raw,initial(),()=>false));});
