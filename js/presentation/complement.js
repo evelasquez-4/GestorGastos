@@ -42,6 +42,8 @@ export function complement(main, r, app, validate, render, notify) {
     }
   };
   if (r === 'settings') {
+    const settings = el('section');
+    settings.className = 'settings-form';
     for (const [key, label, options] of [
       [
         'language',
@@ -76,8 +78,9 @@ export function complement(main, r, app, validate, render, notify) {
         render();
       });
       l.append(select);
-      main.append(l);
+      settings.append(l);
     }
+    main.append(settings);
     return;
   }
   if (r === 'maintenance') {

@@ -76,6 +76,8 @@ const dictionary = {
 };
 Object.assign(dictionary, {
   Confirmación: 'Confirmation',
+  Advertencia: 'Warning',
+  Aceptar: 'OK',
   Confirmar: 'Confirm',
   'Fecha futura: no afecta el saldo disponible todavía.':
     'Future date: does not affect available balance yet.',

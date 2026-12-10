@@ -353,6 +353,32 @@ main > label input {
   max-width: 100%;
   min-height: 44px;
 }
+.settings-form {
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  width: 100%;
+  margin: 32px auto;
+}
+.settings-form label {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 360px);
+  text-align: center;
+  font-weight: 600;
+}
+.settings-form select {
+  width: 100%;
+  min-height: 88px;
+  padding: 20px;
+  font: inherit;
+  font-size: 1.5rem;
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: inherit;
+}
 fieldset {
   min-width: 0;
   margin: 12px 0;
@@ -440,9 +466,19 @@ dialog button {
   margin: 8px;
   min-height: 44px;
 }
+.warning-dialog {
+  border-color: #d97706;
+}
+.warning-dialog h2 {
+  color: #92400e;
+  margin-top: 0;
+}
 [data-theme='dark'] dialog {
   background: #1e293b;
   color: #f8fafc;
+}
+[data-theme='dark'] .warning-dialog h2 {
+  color: #fbbf24;
 }
 
 @font-face {

@@ -1,4 +1,4 @@
-import { confirmDialog } from './dialog.js';
+import { alertDialog, confirmDialog } from './dialog.js';
 import { translate as tr, catalogLabel } from './i18n.js';
 import { historyControls } from './overview.js';
 import { today } from '../domain/finance.js';
@@ -60,17 +60,18 @@ export function operations(
   quickOnly = false,
 ) {
   const s = app.store.state;
-  const run = async (fn) => {
+  const run = async (fn, modalError = false) => {
     try {
       if ((await fn()) !== false) {
         refresh();
         report('Cambios guardados.');
       }
     } catch (e) {
-      report(e.message, true);
+      if (modalError) await alertDialog(e.message);
+      else report(e.message, true);
     }
   };
-  async function confirmed(fn) {
+  async function confirmed(fn, dialogOptions = {}) {
     const before = app.store.state;
     let warning;
     const preview = fn((msg) => {
@@ -85,6 +86,7 @@ export function operations(
           .split('\n')
           .map((trLine) => tr(trLine))
           .join('\n'),
+        dialogOptions,
       ))
     )
       return false;
@@ -182,14 +184,18 @@ export function operations(
     update();
     cat.required = true;
     submit(f, (data) =>
-      run(() =>
-        confirmed((cb) =>
-          app.saveTransaction(
-            { ...data, isOpening: opening.checked },
-            old?.id,
-            cb,
+      run(
+        () =>
+          confirmed(
+            (cb) =>
+              app.saveTransaction(
+                { ...data, isOpening: opening.checked },
+                old?.id,
+                cb,
+              ),
+            { title: 'Advertencia', kind: 'warning-dialog' },
           ),
-        ),
+        true,
       ),
     );
     f.append(button(tr('Cancelar'), refresh));
